@@ -123,3 +123,7 @@ Project Category: Data Analytics
 Tool: Microsoft Excel
 
 Created by: Charishma Reddy C
+
+## Dashboard Preview
+
+![HR Employee Attrition Dashboard](Dashboard_Screenshot.jpeg)
